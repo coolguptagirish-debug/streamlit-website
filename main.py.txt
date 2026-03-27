@@ -1,0 +1,5 @@
+import streamlit as st
+st.title("Differences between java and python")
+st.write("First lets do a simple differenciation between them")
+st.column(2)=first_column , second_column
+with first_column:
